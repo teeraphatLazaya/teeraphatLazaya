@@ -31,42 +31,6 @@
 
 ---
 
-<h3 align="center">Tech Stack & Tools</h3>
-
-<h4 align="center">Languages & Database</h4>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,oracle" />
-</p>
-
-<p align="center">
-  Python · SQL · PL/SQL · Oracle Database
-</p>
-
-<h4 align="center">Development Tools</h4>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
----
-
-<h3 align="center">GitHub Contributions</h3>
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/16a34a/teeraphatLazaya"
-    alt="Teeraphat GitHub Contribution Calendar"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <sub>Contribution Activity · Last 12 Months</sub>
-</p>
-
----
-
 <h3 align="center">GitHub Statistics</h3>
 
 <p align="center">
