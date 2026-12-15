@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Teeraphat
+# 👋 Hi, I'm Thilaphat
 
 <h3 align="center">Full Stack Developer | Database Enthusiast</h3>
 
